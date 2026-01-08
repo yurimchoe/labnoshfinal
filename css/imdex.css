@@ -1,0 +1,593 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: pre;
+    src: url(../font/static/Pretendard-Regular.otf);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+header {
+    position: absolute;
+    z-index: 100;
+    width: 100%;
+    height: auto;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    font-family: pre;
+}
+
+.topcolor {
+    background-color: #14259B;
+    width: 100%;
+    height: 1.5vw;
+}
+
+.logo {
+    margin-top: 0.31vw;
+}
+
+nav>ul,
+nav {
+    display: flex;
+}
+
+nav {
+    margin: 3.3vw 7.3vw;
+}
+
+.inner {
+    top: 5.21px;
+    left: 15.63px;
+    width: 72.92px;
+}
+
+.inner .btinner .hamburger:hover span {
+    background-color: #14259B;
+
+}
+
+
+.inner li ul li:hover {
+    color: #14259B;
+
+}
+
+.btinner {
+    display: flex;
+    margin-left: 4.5vw;
+    font-size: 1.25rem;
+    font-weight: 800;
+    font-family: "Noto Sans KR", sans-serif;
+
+}
+
+.btinner li {
+    margin: 0.37vW 1.04vw;
+}
+
+.iconinner {
+    display: flex;
+    gap: 1.48vw;
+    position: relative;
+    padding: 0.26vw;
+    margin-left: 50px;
+}
+
+.iconinner li:nth-child(1) {
+    padding-top: 0.15vw;
+    cursor: pointer;
+}
+
+.joininner {
+    font-weight: 600;
+    font-size: 0.9vw;
+    margin-left: 400px;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.joininner>* {
+    margin: 0 0.36vw;
+}
+
+.joininner {
+    display: flex;
+    white-space: nowrap;
+    right: 8.8vw;
+    top: 0.5vw;
+    line-height: 38px;
+}
+
+.hamburger span {
+    width: 1.3vw;
+    height: 0.15vw;
+    display: flex;
+    background-color: black;
+    margin: 0.26vw 0;
+}
+
+.hamburger span:nth-child(2) {
+    width: 1.14vw;
+}
+
+.searchtab {
+    width: 300px;
+    height: 40px;
+    position: absolute;
+    top: 140px;
+    right: 310px;
+    border-radius: 20px;
+    display: none;
+
+}
+
+.searchtab input {
+    box-shadow: 1px 1px 1px #4d4d4d;
+    width: 300px;
+    border: none;
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 10px;
+    background-color: rgba(255, 255, 255, 80%);
+    position: relative;
+    text-align: center;
+}
+
+.searchtab i {
+
+    position: absolute;
+    top: 11px;
+    right: 5px;
+    color: #4d4d4d;
+
+}
+
+/* -배너부분 */
+
+.yrSwiper .swiper-slide .titlewrap {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity .14s ease, transform .14s ease;
+}
+
+.yrSwiper .swiper-slide-active .titlewrap {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.yrSwiper .titlewrap {
+    position: absolute;
+    top: 40%;
+    left: 10.4vw;
+}
+
+
+.titlewrap {
+    position: absolute;
+    top: 40%;
+    left: 10.4vw;
+}
+
+.title1 {
+    font-size: 2vw;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.title2 {
+    font-size: 50px;
+    font-weight: 600;
+    font-family: "Noto Sans KR", sans-serif;
+    margin-top: 0.4vw;
+}
+
+.pcbutton {
+    padding: 2.08vw 0;
+    font-size: 23px;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.swiper-slide {
+    color: #302222;
+}
+
+.yr2 .swiper-slide>img {
+    width: 326px;
+    height: 355px;
+    border-radius: 30px 30px 0 0;
+}
+
+/* sec1 */
+
+.sec1 {
+    height: 36.45vw;
+    width: 100%;
+    position: relative;
+}
+
+.addbt {
+    position: absolute;
+    bottom: 1.56vw;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 1px solid #302222;
+    border-radius: 1.56vw;
+    width: 5.2vw;
+    text-align: center;
+    height: 2.08vw;
+    line-height: 1.8vw;
+}
+
+.tabcontentwrap>* {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 3.6vw;
+    cursor: pointer;
+}
+
+.tabconbox .contentstitle {
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+.tabcontentwrap .tabconbox:hover img {
+    transform: scale(1.2);
+
+}
+
+
+
+.tabconbox img {
+    width: 145px;
+    height: 230px;
+    object-fit: contain;
+}
+
+
+.bigtitle {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+    margin: 3.6vw auto;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.tabbutton1 {
+    display: flex;
+    gap: 1.56vw;
+    justify-content: center;
+    margin: 4vw;
+    font-size: 20px;
+    font-family: "Noto Sans KR", sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.tabbutton1>* {
+    width: 9.6vw;
+    height: 2.75vw;
+    white-space: nowrap;
+    border: 1px solid #302222;
+    border-radius: 1.56vw;
+    text-align: center;
+    line-height: 2.7vw;
+    background-color: #f0f0f0;
+}
+
+.tabbutton1>*.on {
+    background-color: #14259B;
+    color: white;
+}
+
+
+.contentstitle {
+    text-align: center;
+}
+
+.tabconbox:nth-child(1) img {
+    width: 7.8vw;
+
+}
+
+.tabconbox:nth-child(2) img {
+    width: 6.9vw;
+
+}
+
+
+
+/* 이미지에 a 넣기 */
+/* 배너 */
+.banner1 {
+    margin-top: 5.21vw;
+
+}
+
+.banner1 img {
+    width: 100%;
+}
+
+/* sec2 */
+
+.sec2 {
+    height: 1000px;
+}
+
+
+
+.saleboxwrap {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    height: 620px;
+    transform: translateX(-50%);
+    gap: 3.1vw;
+}
+
+.saleimg img {
+    width: 307px;
+    height: 369px;
+    object-fit: contain;
+
+}
+
+.letterwrap {
+    margin-left: 20px;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+
+.salebigtitle {
+    font-size: 20x;
+    font-weight: 800;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+
+
+.saleprice {
+    font-size: 18px;
+    color: #AEAEAE;
+    text-decoration: line-through;
+    font-weight: 600;
+    margin-top: 2px;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.fullprice {
+    display: flex;
+    margin-top: 2px;
+}
+
+.discount {
+    color: #14259B;
+    font-weight: 800;
+    font-size: 24px;
+    margin-right: 5px;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.disprice {
+    font-weight: 800;
+    font-size: 24px;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+/* footer */
+
+.flogo {
+    margin-bottom: 20px;
+}
+
+.footerwrap {
+    display: flex;
+    gap: 120px;
+    height: 374px;
+    background-color: #F0F0F0;
+    justify-content: center;
+    padding: 100px 0;
+    font-family: "Noto Sans KR", sans-serif;
+    line-height: 160%;
+}
+
+
+.fleft {
+    padding-left: 20px;
+}
+
+.fcenter a {
+    display: flex;
+    margin: 10px auto;
+
+}
+
+.frightwrap b {
+    display: flex;
+}
+
+.fright h1 {
+    margin-bottom: 20px;
+    color: #14259B;
+    font-family: "Noto Sans KR", sans-serif;
+
+}
+
+.ficonwrap {
+    margin-top: 10px;
+}
+
+/* sec3 */
+.sec3 {
+    height: 690px;
+    background-color: #CAD6FF;
+    position: relative;
+    display: flex;
+    width: 100%;
+}
+
+.sec3title {
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 120px;
+    font-weight: 800;
+    position: absolute;
+    top: -115px;
+    left: 200px;
+    color: #CAD6FF;
+}
+
+.sec3 .ytube {
+    margin-left: 200px;
+    padding: 85px 0;
+}
+
+.sec3 .ytube iframe {
+    border: 10px solid white;
+}
+
+.sec3wrap {
+    padding: 100px 70px;
+}
+
+.sec3bigtitle {
+    color: black;
+    background-color: #FBFF8D;
+    width: 230px;
+    height: 50px;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 26px;
+    font-family: "Noto Sans KR", sans-serif;
+    line-height: 50px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.sec3bigtitle img {
+    margin-right: 5px;
+}
+
+
+.midtitle {
+    font-size: 35px;
+    font-weight: 00;
+    color: #00345E;
+    font-family: "Noto Sans KR", sans-serif;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.sec3inner {
+    background-color: #E5E9F9;
+    width: 600px;
+    height: 360px;
+    border-radius: 50px;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: left;
+    padding: 60px 60px;
+}
+
+.sec3tag {
+    margin-top: 20px;
+    color: #000000;
+    font-family: "Noto Sans KR", sans-serif;
+    font-weight: 600;
+}
+
+.sec3add {
+
+    padding: 0px 5px;
+    color: #00345E;
+    display: inline-block;
+    margin-top: 25px;
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 18px;
+}
+
+
+/* sec4 */
+.sec4 {
+    width: 100%;
+    margin-top: 150px;
+}
+
+.sec4wrap {
+    width: 78%;
+    margin: 0 auto;
+}
+
+
+/* sec5 */
+
+.sec5 {
+    width: 100%;
+    height: 800px;
+    margin-top: 200px;
+}
+
+.sec5 .ratewrap {
+    display: flex;
+}
+
+.yr2 {
+    transform: translatex(60px);
+    height: 620px;
+}
+
+
+.yr2 .swiper-pagination-bullet-active{
+   background-color: #000000;
+   margin-right: 20px;
+   
+}
+
+.yr2inner {
+    width: 326px;
+    font-size: 13px;
+}
+
+footer .gotop{
+    width: 60px;
+    height: 60px;
+
+}
+
+footer .gotop{
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    background-color: #14259B;
+    font-size: 14px;
+    padding-top: 5px;
+    color: #fff;
+    font-weight: 500;
+    text-align: center;
+    position: fixed;
+    right: 50px;
+    bottom: 300px;
+    z-index: 100;
+    display: none;
+}
